@@ -1,0 +1,41 @@
+{
+  "model": "SonyResearch/Woosh-DFlow",
+  "sample_rate": 48000,
+  "seconds": 5,
+  "steps": 4,
+  "cfg": 4.5,
+  "layers": [
+    {
+      "name": "cave_ambience",
+      "prompt": "deep underground cave ruins, cold air, dripping water, wide stone chamber reverberation, low subterranean rumble, no music, no speech"
+    },
+    {
+      "name": "cave_drips",
+      "prompt": "irregular water drops hitting stone pools inside an ancient cave, close detailed drips and echoes, no music, no speech"
+    },
+    {
+      "name": "cave_rockfall",
+      "prompt": "small rockfall and loose stones cascading down a cavern wall, dusty impacts and long cave reverb, no music, no speech"
+    }
+  ],
+  "mix": [
+    {
+      "layer": "cave_ambience",
+      "delay_s": 0,
+      "gain": 0.44,
+      "pan": 0
+    },
+    {
+      "layer": "cave_drips",
+      "delay_s": 0.35,
+      "gain": 0.28,
+      "pan": 0.25
+    },
+    {
+      "layer": "cave_rockfall",
+      "delay_s": 1.8,
+      "gain": 0.46,
+      "pan": -0.15
+    }
+  ]
+}

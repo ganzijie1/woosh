@@ -1,0 +1,41 @@
+{
+  "model": "SonyResearch/Woosh-DFlow",
+  "sample_rate": 48000,
+  "seconds": 5,
+  "steps": 4,
+  "cfg": 4.5,
+  "layers": [
+    {
+      "name": "storm_waves",
+      "prompt": "violent storm waves crashing against a wooden harbor pier at night, heavy spray and low ocean rumble, no music, no speech"
+    },
+    {
+      "name": "harbor_wind",
+      "prompt": "strong coastal wind through ropes, sails and wooden dock structures, creaking timber, wet storm air, no music, no speech"
+    },
+    {
+      "name": "harbor_horn",
+      "prompt": "single distant ship horn in a stormy harbor, long echo over water, rain and wind tail, no music, no speech"
+    }
+  ],
+  "mix": [
+    {
+      "layer": "storm_waves",
+      "delay_s": 0,
+      "gain": 0.46,
+      "pan": 0
+    },
+    {
+      "layer": "harbor_wind",
+      "delay_s": 0.25,
+      "gain": 0.32,
+      "pan": -0.2
+    },
+    {
+      "layer": "harbor_horn",
+      "delay_s": 1.5,
+      "gain": 0.4,
+      "pan": 0.15
+    }
+  ]
+}

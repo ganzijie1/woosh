@@ -8,14 +8,15 @@
 - [冰雹与暴雨](assets/woosh-dflow/woosh-weather/index.html)
 - [战场多层音效](assets/woosh-dflow/woosh-battlefield/index.html)
 - [古代集市、竹林暴雨与寄秋亭夜景](assets/woosh-dflow/woosh-scenes/index.html)
+- [港口暴风雨、地下洞穴遗迹与雪夜小镇](assets/woosh-dflow/woosh-scenes-extra/index.html)
 
-每个试听页都包含 WAV、MP3、分层音频和生成参数。战场与其他场景还包含最终立体声混音。
+每个试听页都包含 WAV、MP3、分层音频和生成参数。多层场景还包含最终立体声混音。
 
 ## 生成规格
 
 - 采样率为 48 kHz
 - Woosh-DFlow 采样步数为 4
-- 爆炸、天气和场景音频采用 5 秒短片段
+- 音频采用 5 秒短片段
 - 多层混音加入时间延迟、增益、左右声像和软削波
 - 所有音频均在 NVIDIA RTX 3060 上完成生成
 

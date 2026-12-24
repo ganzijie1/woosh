@@ -1,0 +1,41 @@
+{
+  "model": "SonyResearch/Woosh-DFlow",
+  "sample_rate": 48000,
+  "seconds": 5,
+  "steps": 4,
+  "cfg": 4.5,
+  "layers": [
+    {
+      "name": "snow_wind",
+      "prompt": "quiet snow-covered town at night, cold wind through empty narrow streets, soft snow movement and distant wooden shutters, no music, no speech"
+    },
+    {
+      "name": "snow_steps",
+      "prompt": "slow footsteps crunching through fresh snow on a quiet village street, close and mid-distance steps, no music, no speech"
+    },
+    {
+      "name": "snow_bell",
+      "prompt": "distant winter town bell ringing once through falling snow, soft long reverb, cold night ambience, no music, no speech"
+    }
+  ],
+  "mix": [
+    {
+      "layer": "snow_wind",
+      "delay_s": 0,
+      "gain": 0.4,
+      "pan": 0
+    },
+    {
+      "layer": "snow_steps",
+      "delay_s": 0.8,
+      "gain": 0.3,
+      "pan": 0.25
+    },
+    {
+      "layer": "snow_bell",
+      "delay_s": 1.6,
+      "gain": 0.4,
+      "pan": -0.2
+    }
+  ]
+}
