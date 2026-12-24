@@ -1,0 +1,82 @@
+{
+  "model": "SonyResearch/Woosh-DFlow",
+  "sample_rate": 48000,
+  "seconds": 5,
+  "steps": 4,
+  "cfg": 4.5,
+  "content_note": "Fictional non-graphic suspense soundscape. No blood or gore.",
+  "layers": [
+    {
+      "name": "night_alley",
+      "prompt": "quiet winter night alley in an old city district, distant wind, wooden gates, faint street ambience, tense cinematic atmosphere, no music, no speech"
+    },
+    {
+      "name": "approaching_steps",
+      "prompt": "measured footsteps approaching through a narrow stone alley, leather shoes on damp pavement, suspenseful spacing, no music, no speech"
+    },
+    {
+      "name": "blade_unsheathed",
+      "prompt": "brief knife or short sword unsheathed from a leather scabbard, crisp metal ring, restrained cinematic sound effect, no blood, no gore, no music"
+    },
+    {
+      "name": "brief_struggle",
+      "prompt": "short non-graphic close-quarters struggle, cloth movement, one sharp shove and muffled impact against a wooden wall, no blood, no gore, no music"
+    },
+    {
+      "name": "body_fall",
+      "prompt": "single muffled body fall onto a wooden floor and loose fabric settling, non-graphic cinematic sound effect, no blood, no gore, no music"
+    },
+    {
+      "name": "distant_alarm",
+      "prompt": "distant night watch alarm and hurried footsteps far away, old city street reverb, indistinct calls without intelligible words, no music"
+    },
+    {
+      "name": "aftermath_wind",
+      "prompt": "empty alley after a sudden violent event, cold wind, loose paper flutter, distant city hush, tense aftermath, no music, no speech"
+    }
+  ],
+  "mix": [
+    {
+      "layer": "night_alley",
+      "delay_s": 0,
+      "gain": 0.32,
+      "pan": 0
+    },
+    {
+      "layer": "approaching_steps",
+      "delay_s": 0.45,
+      "gain": 0.34,
+      "pan": -0.25
+    },
+    {
+      "layer": "blade_unsheathed",
+      "delay_s": 0.95,
+      "gain": 0.28,
+      "pan": 0.25
+    },
+    {
+      "layer": "brief_struggle",
+      "delay_s": 1.25,
+      "gain": 0.42,
+      "pan": 0.1
+    },
+    {
+      "layer": "body_fall",
+      "delay_s": 1.75,
+      "gain": 0.46,
+      "pan": -0.05
+    },
+    {
+      "layer": "distant_alarm",
+      "delay_s": 2.35,
+      "gain": 0.28,
+      "pan": 0.3
+    },
+    {
+      "layer": "aftermath_wind",
+      "delay_s": 2.1,
+      "gain": 0.25,
+      "pan": -0.2
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "model": "SonyResearch/Woosh-DFlow",
+  "sample_rate": 48000,
+  "seconds": 5,
+  "steps": 4,
+  "cfg": 4.5,
+  "content_note": "Fictional audio-only graphic horror detail, including wet impacts, blood spray, wounded breath and blood drips.",
+  "layers": [
+    {
+      "name": "night_alley",
+      "prompt": "quiet winter night alley in an old city district, distant wind, wooden gates, faint street ambience, tense cinematic atmosphere, no music, no speech"
+    },
+    {
+      "name": "approaching_steps",
+      "prompt": "measured footsteps approaching through a narrow stone alley, leather shoes on damp pavement, suspenseful spacing, no music, no speech"
+    },
+    {
+      "name": "blade_unsheathed",
+      "prompt": "brief knife or short sword unsheathed from a leather scabbard, crisp metal ring, restrained cinematic sound effect, no blood, no gore, no music"
+    },
+    {
+      "name": "brief_struggle",
+      "prompt": "short non-graphic close-quarters struggle, cloth movement, one sharp shove and muffled impact against a wooden wall, no blood, no gore, no music"
+    },
+    {
+      "name": "body_fall",
+      "prompt": "single muffled body fall onto a wooden floor and loose fabric settling, non-graphic cinematic sound effect, no blood, no gore, no music"
+    },
+    {
+      "name": "distant_alarm",
+      "prompt": "distant night watch alarm and hurried footsteps far away, old city street reverb, indistinct calls without intelligible words, no music"
+    },
+    {
+      "name": "aftermath_wind",
+      "prompt": "empty alley after a sudden violent event, cold wind, loose paper flutter, distant city hush, tense aftermath, no music, no speech"
+    }
+  ],
+  "mix": [
+    {
+      "layer": "night_alley",
+      "delay_s": 0,
+      "gain": 0.32,
+      "pan": 0
+    },
+    {
+      "layer": "approaching_steps",
+      "delay_s": 0.45,
+      "gain": 0.34,
+      "pan": -0.25
+    },
+    {
+      "layer": "blade_unsheathed",
+      "delay_s": 0.95,
+      "gain": 0.28,
+      "pan": 0.25
+    },
+    {
+      "layer": "brief_struggle",
+      "delay_s": 1.25,
+      "gain": 0.42,
+      "pan": 0.1
+    },
+    {
+      "layer": "body_fall",
+      "delay_s": 1.75,
+      "gain": 0.46,
+      "pan": -0.05
+    },
+    {
+      "layer": "distant_alarm",
+      "delay_s": 2.35,
+      "gain": 0.28,
+      "pan": 0.3
+    },
+    {
+      "layer": "aftermath_wind",
+      "delay_s": 2.1,
+      "gain": 0.25,
+      "pan": -0.2
+    }
+  ],
+  "gore_layers": [
+    {
+      "name": "wet_stab_impact",
+      "prompt": "graphic horror sound effect, sudden wet stabbing impact into a body, visceral close-range flesh impact, wet slap and short metallic movement, no music, no spoken words"
+    },
+    {
+      "name": "blood_spray",
+      "prompt": "graphic horror sound effect, pressurized blood spray and wet droplets splattering onto stone and cloth, close detail, no music, no spoken words"
+    },
+    {
+      "name": "wounded_breath",
+      "prompt": "strained wounded breathing, wet gasp and choking exhale after an attack, no intelligible words, cinematic horror sound effect, no music"
+    },
+    {
+      "name": "blood_drips",
+      "prompt": "slow thick blood drops falling onto stone floor and cloth in a silent alley, wet drips, sticky aftermath detail, no music, no spoken words"
+    }
+  ],
+  "gore_mix": "assassination_scene_gore_mix.wav"
+}

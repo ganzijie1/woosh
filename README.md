@@ -8,7 +8,7 @@
 - [冰雹与暴雨](assets/woosh-dflow/woosh-weather/index.html)
 - [战场多层音效](assets/woosh-dflow/woosh-battlefield/index.html)
 - [古代集市、竹林暴雨与寄秋亭夜景](assets/woosh-dflow/woosh-scenes/index.html)
-- [港口暴风雨、地下洞穴遗迹与雪夜小镇](assets/woosh-dflow/woosh-scenes-extra/index.html)`r`n- [历史剧战地多层声景](assets/woosh-dflow/woosh-226-inspired/index.html)
+- [港口暴风雨、地下洞穴遗迹与雪夜小镇](assets/woosh-dflow/woosh-scenes-extra/index.html)`r`n- [历史剧战地多层声景](assets/woosh-dflow/woosh-226-inspired/index.html)`r`n- [刺杀悬疑多层声景](assets/woosh-dflow/woosh-assassination/index.html)
 
 每个试听页都包含 WAV、MP3、分层音频和生成参数。多层场景还包含最终立体声混音。
 
@@ -25,4 +25,5 @@
 本仓库不包含模型权重。Woosh 公开权重采用 CC-BY-NC，商用前需要核对原始许可。原始代码和权重许可请以 [Woosh 官方仓库](https://github.com/SonyResearch/Woosh) 的说明为准。
 
 这些音频是项目测试草稿，使用前请根据最终画面重新做响度、距离和时间同步调整。
+
 
