@@ -1,0 +1,41 @@
+{
+  "model": "SonyResearch/Woosh-DFlow",
+  "sample_rate": 48000,
+  "seconds": 5,
+  "steps": 4,
+  "cfg": 4.5,
+  "layers": [
+    {
+      "name": "market_ambience",
+      "prompt": "busy ancient East Asian market street, layered crowd murmur without intelligible speech, cloth stalls, wooden buildings, lively daytime ambience, no music"
+    },
+    {
+      "name": "market_cart",
+      "prompt": "wooden handcart rolling over stone pavement, wheel creaks and small rattles, passing through a market street, no music, no speech"
+    },
+    {
+      "name": "market_clatter",
+      "prompt": "ceramic bowls, metal tools and wooden stall objects clattering in a busy old market, short irregular details, no music, no speech"
+    }
+  ],
+  "mix": [
+    {
+      "layer": "market_ambience",
+      "delay_s": 0,
+      "gain": 0.42,
+      "pan": -0.05
+    },
+    {
+      "layer": "market_cart",
+      "delay_s": 0.7,
+      "gain": 0.32,
+      "pan": 0.25
+    },
+    {
+      "layer": "market_clatter",
+      "delay_s": 1.25,
+      "gain": 0.28,
+      "pan": -0.3
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "model": "SonyResearch/Woosh-DFlow",
+  "prompt": "single close-range explosion, sharp pressure crack, deep low-frequency boom, expanding shockwave, falling debris and small sparks, short stone courtyard echo, cinematic game sound effect, no music, no speech",
+  "duration_s": 5.0,
+  "sample_rate": 48000,
+  "steps": 4,
+  "cfg": 4.5,
+  "renoise": [
+    0,
+    0.5,
+    0.5,
+    0.3
+  ],
+  "device": "NVIDIA GeForce RTX 3060",
+  "license_note": "weights CC-BY-NC"
+}

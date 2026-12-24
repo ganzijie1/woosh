@@ -1,0 +1,41 @@
+{
+  "model": "SonyResearch/Woosh-DFlow",
+  "sample_rate": 48000,
+  "seconds": 5,
+  "steps": 4,
+  "cfg": 4.5,
+  "layers": [
+    {
+      "name": "pavilion_ambience",
+      "prompt": "quiet stone pavilion courtyard at night, soft mountain wind, wooden eaves and distant water, tranquil ancient garden ambience, no music, no speech"
+    },
+    {
+      "name": "night_insects",
+      "prompt": "close crickets and cicadas around a Chinese pavilion at night, natural varied insect chorus, gentle air, no music, no speech"
+    },
+    {
+      "name": "distant_bell",
+      "prompt": "single distant temple bell echoing across a quiet valley at night, long stone courtyard reverb, soft wind tail, no music, no speech"
+    }
+  ],
+  "mix": [
+    {
+      "layer": "pavilion_ambience",
+      "delay_s": 0,
+      "gain": 0.42,
+      "pan": 0
+    },
+    {
+      "layer": "night_insects",
+      "delay_s": 0.2,
+      "gain": 0.3,
+      "pan": 0.25
+    },
+    {
+      "layer": "distant_bell",
+      "delay_s": 1.4,
+      "gain": 0.42,
+      "pan": -0.15
+    }
+  ]
+}

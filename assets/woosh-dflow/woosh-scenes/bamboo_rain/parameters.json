@@ -1,0 +1,41 @@
+{
+  "model": "SonyResearch/Woosh-DFlow",
+  "sample_rate": 48000,
+  "seconds": 5,
+  "steps": 4,
+  "cfg": 4.5,
+  "layers": [
+    {
+      "name": "rain_on_bamboo",
+      "prompt": "heavy rain falling on bamboo leaves and tiled roofs, dense wet ambience, water splashes on stone ground, no music, no speech"
+    },
+    {
+      "name": "bamboo_wind",
+      "prompt": "strong wind moving a bamboo grove, hollow bamboo knocks and leaf rustle, humid storm air, no music, no speech"
+    },
+    {
+      "name": "wet_frogs",
+      "prompt": "distant frogs and small wet-ground insects after rain in a bamboo garden, natural night ambience, no music, no speech"
+    }
+  ],
+  "mix": [
+    {
+      "layer": "rain_on_bamboo",
+      "delay_s": 0,
+      "gain": 0.48,
+      "pan": 0
+    },
+    {
+      "layer": "bamboo_wind",
+      "delay_s": 0.25,
+      "gain": 0.32,
+      "pan": -0.2
+    },
+    {
+      "layer": "wet_frogs",
+      "delay_s": 1.0,
+      "gain": 0.24,
+      "pan": 0.25
+    }
+  ]
+}

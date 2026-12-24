@@ -1,0 +1,72 @@
+{
+  "model": "SonyResearch/Woosh-DFlow",
+  "sample_rate": 48000,
+  "seconds": 5.0,
+  "steps": 4,
+  "cfg": 4.5,
+  "layers": [
+    {
+      "name": "distant_artillery",
+      "prompt": "distant battlefield artillery, heavy cannon fire far away, rolling low-frequency blasts, smoke-filled open field ambience, no music, no speech"
+    },
+    {
+      "name": "close_explosion",
+      "prompt": "close-range battlefield explosion, sharp pressure crack, deep boom, shockwave, dirt and stone debris, short tail, no music, no speech"
+    },
+    {
+      "name": "automatic_gunfire",
+      "prompt": "rapid automatic rifle fire in a battlefield, short bursts, metallic muzzle reports, mid-distance combat ambience, no music, no speech"
+    },
+    {
+      "name": "bullet_whizz",
+      "prompt": "several bullets whizzing past the listener at different distances, fast air tears, brief doppler movement, battlefield ambience, no music, no speech"
+    },
+    {
+      "name": "debris_impacts",
+      "prompt": "falling rubble and metal fragments striking dirt and stone after an explosion, scattered impacts, smoke and dust, no music, no speech"
+    },
+    {
+      "name": "battle_rumble",
+      "prompt": "continuous low battlefield rumble, distant artillery, wind through smoke, subtle radio-like static without intelligible speech, tense war ambience, no music"
+    }
+  ],
+  "mix": [
+    {
+      "layer": "battle_rumble",
+      "delay_s": 0.0,
+      "gain": 0.24,
+      "pan": 0.0
+    },
+    {
+      "layer": "distant_artillery",
+      "delay_s": 0.2,
+      "gain": 0.42,
+      "pan": -0.15
+    },
+    {
+      "layer": "automatic_gunfire",
+      "delay_s": 0.65,
+      "gain": 0.34,
+      "pan": 0.25
+    },
+    {
+      "layer": "bullet_whizz",
+      "delay_s": 1.05,
+      "gain": 0.28,
+      "pan": -0.55
+    },
+    {
+      "layer": "close_explosion",
+      "delay_s": 1.55,
+      "gain": 0.55,
+      "pan": 0.05
+    },
+    {
+      "layer": "debris_impacts",
+      "delay_s": 2.05,
+      "gain": 0.3,
+      "pan": 0.35
+    }
+  ],
+  "mix_output": "battlefield_layered_mix.wav"
+}
