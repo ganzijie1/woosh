@@ -1,0 +1,92 @@
+{
+  "model": "SonyResearch/Woosh-DFlow",
+  "sample_rate": 48000,
+  "seconds": 5,
+  "steps": 4,
+  "cfg": 4.5,
+  "copyright_note": "Original historical-drama soundscape. No source recording, lyrics or recognizable melody used.",
+  "layers": [
+    {
+      "name": "winter_barracks",
+      "prompt": "1930s Tokyo winter military barracks courtyard at night, cold wind, wooden buildings, distant city hush, tense historical drama ambience, no music, no speech"
+    },
+    {
+      "name": "marching_boots",
+      "prompt": "synchronized military boots marching on wet stone streets, disciplined formation, close and mid distance, historical drama sound effect, no music, no speech"
+    },
+    {
+      "name": "rifle_metal",
+      "prompt": "rifle bolts, slings and metal equipment being checked in a dim barracks, restrained soldiers preparing, close detailed mechanical sounds, no music, no speech"
+    },
+    {
+      "name": "old_truck",
+      "prompt": "old military truck idling and passing on a narrow city street, heavy mechanical rumble, exhaust and tires on wet pavement, no music, no speech"
+    },
+    {
+      "name": "distant_crowd",
+      "prompt": "distant crowd murmur and shouted slogans without intelligible words, 1930s urban unrest, tense street atmosphere, no music, no speech"
+    },
+    {
+      "name": "radio_static",
+      "prompt": "old radio static with indistinct announcement fragments, no intelligible words, small room reverb, historical crisis ambience, no music"
+    },
+    {
+      "name": "original_brass",
+      "prompt": "distant original period military brass fanfare, slow ominous march texture, no recognizable melody, no lyrics, no vocals"
+    },
+    {
+      "name": "winter_flags",
+      "prompt": "cold winter wind through a narrow government district alley, flags and paper signs fluttering, distant city resonance, no music, no speech"
+    }
+  ],
+  "mix": [
+    {
+      "layer": "winter_barracks",
+      "delay_s": 0,
+      "gain": 0.3,
+      "pan": 0
+    },
+    {
+      "layer": "marching_boots",
+      "delay_s": 0.55,
+      "gain": 0.42,
+      "pan": -0.15
+    },
+    {
+      "layer": "rifle_metal",
+      "delay_s": 1.0,
+      "gain": 0.26,
+      "pan": 0.35
+    },
+    {
+      "layer": "old_truck",
+      "delay_s": 1.35,
+      "gain": 0.34,
+      "pan": 0.2
+    },
+    {
+      "layer": "distant_crowd",
+      "delay_s": 0.8,
+      "gain": 0.28,
+      "pan": -0.25
+    },
+    {
+      "layer": "radio_static",
+      "delay_s": 1.8,
+      "gain": 0.18,
+      "pan": 0.4
+    },
+    {
+      "layer": "original_brass",
+      "delay_s": 2.15,
+      "gain": 0.3,
+      "pan": -0.1
+    },
+    {
+      "layer": "winter_flags",
+      "delay_s": 0,
+      "gain": 0.22,
+      "pan": 0.1
+    }
+  ]
+}
